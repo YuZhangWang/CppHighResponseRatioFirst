@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/72HighResponseRatioFirst` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppHighResponseRatioFirst`](https://github.com/YuZhangWang/CppHighResponseRatioFirst) |
-| 配套博客 | [高响应比优先调度](https://yuzhang.wang/project-cpp-high-response-ratio-first/) |
+| 配套博客 | [高响应比优先调度](https://yuzhang.wang/207-cpp-high-response-ratio-first/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ static void RemoveTrailingNewline(char* Text)
 
 ## 相关文章
 
-- 博客文章：[高响应比优先调度](https://yuzhang.wang/project-cpp-high-response-ratio-first/)
+- 博客文章：[高响应比优先调度](https://yuzhang.wang/207-cpp-high-response-ratio-first/)
 - GitHub 仓库：[CppHighResponseRatioFirst](https://github.com/YuZhangWang/CppHighResponseRatioFirst)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
